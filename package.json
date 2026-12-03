@@ -11,7 +11,8 @@
     "test:games": "node scripts/validate-games.cjs",
     "test:labs": "node scripts/validate-labs.cjs",
     "test:forms": "node scripts/validate-forms.cjs",
-    "test:materials": "node scripts/validate-materials.cjs"
+    "test:materials": "node scripts/validate-materials.cjs",
+    "prebuild": "node scripts/import-minitestes-lp-2serie.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.45.4",
